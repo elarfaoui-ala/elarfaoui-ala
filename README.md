@@ -90,6 +90,7 @@ const ala = {
 Fresh posts from [my portfolio blog](https://alaarfaoui.vercel.app/blog), pulled in automatically:
 
 <!-- BLOG_POSTS:START -->
+- [Dockerfile: 5 Common Mistakes and Best Practices for a Fast, Secure Container](https://alaarfaoui.vercel.app/blog/dockerfile-5-mistakes-and-best-practices)
 - [10 Next.js App Router Mistakes &lpar;And Fixes&rpar;](https://alaarfaoui.vercel.app/blog/10-nextjs-app-router-mistakes-and-fixes)
 - [Pragmatic Git: Commands I Use Every Day](https://alaarfaoui.vercel.app/blog/pragmatic-git-commands-i-use-every-day)
 - [How I Built a SEO-Ready Portfolio with TanStack Start](https://alaarfaoui.vercel.app/blog/building-a-seo-ready-portfolio)
