@@ -90,11 +90,11 @@ const ala = {
 Fresh posts from [my portfolio blog](https://alaarfaoui.vercel.app/blog), pulled in automatically:
 
 <!-- BLOG_POSTS:START -->
+- [Pagination : offset ou curseur ? Le guide pour bien choisir](https://alaarfaoui.vercel.app/blog/pagination-offset-or-cursor-how-to-choose)
 - [Optimising Docker build cache for Node.js and TypeScript projects](https://alaarfaoui.vercel.app/blog/optimising-docker-build-cache-nodejs-typescript)
 - [Caching: When and How to Use It, a Guide for Making the Right Decision](https://alaarfaoui.vercel.app/blog/caching-when-and-how-to-use-it)
 - [Reviewing AI-Generated Code: A Checklist to Validate It](https://alaarfaoui.vercel.app/blog/reviewing-ai-generated-code-checklist)
 - [React Performance: 5 Common Mistakes, How to Measure Them, and Best Practices](https://alaarfaoui.vercel.app/blog/react-performance-5-mistakes-and-how-to-fix-them)
-- [Dockerfile: 5 Common Mistakes and Best Practices for a Fast, Secure Container](https://alaarfaoui.vercel.app/blog/dockerfile-5-mistakes-and-best-practices)
 <!-- BLOG_POSTS:END -->
 
 ---
